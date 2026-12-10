@@ -1,14 +1,14 @@
 {
     "firmware": {
-        "version": "1.0.4",
+        "version": "1.0.5",
         "url": "https://raw.githubusercontent.com/XxAZVDxX/Pupper_Robot_Firmware/main/firmware.bin",
         "size": 3855840,
         "force": 0
     },
-    "version": "1.0.4",
+    "version": "1.0.5",
     "url": "https://raw.githubusercontent.com/XxAZVDxX/Pupper_Robot_Firmware/main/firmware.bin",
     "size": 3855840,
     "force": 0,
     "env": "esp32-p4-power-on-audio",
-    "released_at": "2026-12-10T14:20:14Z"
+    "released_at": "2026-12-10T14:24:47Z"
 }
